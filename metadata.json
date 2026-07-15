@@ -1,0 +1,6 @@
+{
+  "name": "Mbejaji Group",
+  "description": "Portofolio holding company Mbejaji Group yang menaungi Raya Kaftan, Ryf Healthy, Mbejaji Property, Raya Gamis & Daster, Shafa Marwah Umroh Hajj, dan Susu Kambing Etawa 99.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
